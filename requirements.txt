@@ -1,0 +1,6 @@
+pandas
+requests
+sqlalchemy
+matplotlib
+seaborn
+streamlit

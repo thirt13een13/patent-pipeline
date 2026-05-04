@@ -1,0 +1,6 @@
+data/
+venv/
+*.db
+clean_data/*.csv
+__pycache__/
+*.pyc

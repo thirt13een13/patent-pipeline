@@ -1,0 +1,228 @@
+{
+  "total_patents": 200000,
+  "top_inventors": [
+    {
+      "rank": 1,
+      "name": "Shunpei Yamazaki",
+      "country": null,
+      "patents": 68
+    },
+    {
+      "rank": 2,
+      "name": "Kia Silverbrook",
+      "country": null,
+      "patents": 47
+    },
+    {
+      "rank": 3,
+      "name": "Tao Luo",
+      "country": null,
+      "patents": 33
+    },
+    {
+      "rank": 4,
+      "name": "Jonathan P. Ive",
+      "country": null,
+      "patents": 32
+    },
+    {
+      "rank": 5,
+      "name": "Richard P. Howarth",
+      "country": null,
+      "patents": 27
+    },
+    {
+      "rank": 6,
+      "name": "Kangguo Cheng",
+      "country": null,
+      "patents": 27
+    },
+    {
+      "rank": 7,
+      "name": "Duncan Robert Kerr",
+      "country": null,
+      "patents": 25
+    },
+    {
+      "rank": 8,
+      "name": "Bartley K. Andre",
+      "country": null,
+      "patents": 25
+    },
+    {
+      "rank": 9,
+      "name": "Wanshi Chen",
+      "country": null,
+      "patents": 23
+    },
+    {
+      "rank": 10,
+      "name": "Junyi Li",
+      "country": null,
+      "patents": 21
+    },
+    {
+      "rank": 11,
+      "name": "Daniele De Iuliis",
+      "country": null,
+      "patents": 21
+    },
+    {
+      "rank": 12,
+      "name": "Peter Russell-Clarke",
+      "country": null,
+      "patents": 19
+    },
+    {
+      "rank": 13,
+      "name": "Lowell L. Wood, JR.",
+      "country": null,
+      "patents": 18
+    },
+    {
+      "rank": 14,
+      "name": "Shan Liu",
+      "country": null,
+      "patents": 17
+    },
+    {
+      "rank": 15,
+      "name": "Peter Gaal",
+      "country": null,
+      "patents": 17
+    },
+    {
+      "rank": 16,
+      "name": "Daniel J. Coster",
+      "country": null,
+      "patents": 17
+    },
+    {
+      "rank": 17,
+      "name": "Xiaoxia Zhang",
+      "country": null,
+      "patents": 16
+    },
+    {
+      "rank": 18,
+      "name": "Matthew Dean Rohrbach",
+      "country": null,
+      "patents": 16
+    },
+    {
+      "rank": 19,
+      "name": "Christopher J. Stringer",
+      "country": null,
+      "patents": 16
+    },
+    {
+      "rank": 20,
+      "name": "Li Zhang",
+      "country": null,
+      "patents": 15
+    }
+  ],
+  "top_companies": [
+    {
+      "rank": 1,
+      "name": "SAMSUNG DISPLAY CO., LTD.",
+      "patents": 115
+    },
+    {
+      "rank": 2,
+      "name": "International Business Machines Corporation",
+      "patents": 90
+    },
+    {
+      "rank": 3,
+      "name": "Apple Inc.",
+      "patents": 43
+    },
+    {
+      "rank": 4,
+      "name": "CANON KABUSHIKI KAISHA",
+      "patents": 42
+    },
+    {
+      "rank": 5,
+      "name": "HITACHI, LTD.",
+      "patents": 35
+    },
+    {
+      "rank": 6,
+      "name": "SONY GROUP CORPORATION",
+      "patents": 33
+    },
+    {
+      "rank": 7,
+      "name": "Kabushiki Kaisha Toshiba",
+      "patents": 32
+    },
+    {
+      "rank": 8,
+      "name": "Siemens Aktiengesellschaft",
+      "patents": 31
+    },
+    {
+      "rank": 9,
+      "name": "QUALCOMM Incorporated",
+      "patents": 31
+    },
+    {
+      "rank": 10,
+      "name": "LG ELECTRONICS INC.",
+      "patents": 31
+    },
+    {
+      "rank": 11,
+      "name": "Intel Corporation",
+      "patents": 28
+    },
+    {
+      "rank": 12,
+      "name": "General Electric Company",
+      "patents": 27
+    },
+    {
+      "rank": 13,
+      "name": "MITSUBISHI ELECTRIC CORPORATION",
+      "patents": 26
+    },
+    {
+      "rank": 14,
+      "name": "Micron Technology, Inc.",
+      "patents": 25
+    },
+    {
+      "rank": 15,
+      "name": "GOOGLE LLC",
+      "patents": 22
+    },
+    {
+      "rank": 16,
+      "name": "HONDA MOTOR CO., LTD.",
+      "patents": 21
+    },
+    {
+      "rank": 17,
+      "name": "Fujitsu Limited",
+      "patents": 20
+    },
+    {
+      "rank": 18,
+      "name": "Amazon Technologies, Inc.",
+      "patents": 18
+    },
+    {
+      "rank": 19,
+      "name": "Microsoft Technology Licensing, LLC",
+      "patents": 17
+    },
+    {
+      "rank": 20,
+      "name": "Robert Bosch GmbH",
+      "patents": 17
+    }
+  ],
+  "top_countries": []
+}
