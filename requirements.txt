@@ -4,3 +4,4 @@ sqlalchemy
 matplotlib
 seaborn
 streamlit
+plotly==5.24.1
