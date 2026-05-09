@@ -58,7 +58,7 @@ CLEAN_DIR = os.path.join(BASE, "clean_data")
 
 # Number of rows to sample from each file.
 # Set to None to load the entire file (uses more RAM and time).
-SAMPLE_ROWS = 200_000
+SAMPLE_ROWS = 1_000_000
 
 
 # ── Helpers ───────────────────────────────────────────────────────────────────
